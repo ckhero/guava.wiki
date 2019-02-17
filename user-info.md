@@ -14,6 +14,8 @@ name       |string        |用户名字
 point       |int        |用户积分
 rank       |int        |用户排名
 head_img       |string        |用户头像
+level       |string        |用户等级名称
+sign_day       |int        |用户签到天数，也就是学习天数
 
 ### 1.5 返回结果示例
 ```json  
@@ -23,7 +25,9 @@ head_img       |string        |用户头像
     "data": {
         "name": "",
         "point": 1221,
-        "rank": 2,
-        "head_img": ""
+        "rank": 1,
+        "head_img": "",
+        "level": "等级3",
+        "sign_day": 2
     }
 }
