@@ -1,4 +1,9 @@
 Welcome to the guava wiki!
+
+## 用户
 * [登陆 user/login](user/login)
+* [用户信息 user/info](user/info)
+
+## 排行
 * [排行榜 rank/list](rank/list)
-* [用户排名 rank/detail](rank/detail)
+
