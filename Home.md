@@ -18,3 +18,6 @@ Welcome to the guava wiki!
 
 ## 考试
 * [交卷 examination/save](examination-save)
+
+## 资料
+* [资料列表 datum/list](datum-list)
