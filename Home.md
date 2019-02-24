@@ -11,6 +11,7 @@ Welcome to the guava wiki!
 
 ## 课程
 * [是否需要支付 lesson/pay-status](leeson/pay-status)
+* [今天的课程列表 lesson/today](leeson/today)
 
 ## 分享
 * [记录分享操作 share/save](share-save)
