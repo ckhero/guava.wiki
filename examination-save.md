@@ -27,6 +27,6 @@ point       |积分        |point
     "data": {
         "user_lesson_score": 20,
         "user_lesson_right_percent": 100,
-        "point": 2
+        "user_lesson_point": 2
     }
 }
