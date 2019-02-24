@@ -8,3 +8,6 @@ Welcome to the guava wiki!
 * [排行榜 rank/list](rank-list)
 
 * [首页信息 home/index](home-index)
+
+## 课程
+* [是否需要支付 lesson/pay-status](leeson/pay-status)
