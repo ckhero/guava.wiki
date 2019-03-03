@@ -1,6 +1,6 @@
 ## 1. 今天的课程列表
 ### 1.1 请求uri
-    v1/lesson/pay-status
+    v1/lesson/today
 ### 1.2 请求方式
     POST
 
