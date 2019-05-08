@@ -21,6 +21,7 @@ lesson_datum       |array        |课程资料
 -lesson_question_sort       |int        |第几题从1开始
 -lesson_question_type       |int        |题目类型 text;img
 -lesson_question_detail       |int        |题目细节 text为文字，img为图片地址
+-lesson_question_explanation       |string        |题目解析
 -options       |array        |题目选项
 --lesson_question_item_option       |array        |选项
 --lesson_question_item_detail       |array        |选项内容
